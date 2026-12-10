@@ -35,7 +35,7 @@ To run this notebook locally, you need:
    ```
 
 3. **Open and Execute:**
-   * Click on `Python_Assignment_1.ipynb` in the Jupyter dashboard.
+   * Click on `PYFundamentals.ipynb` in the Jupyter dashboard.
    * Run each cell sequentially using **Shift + Enter** (ensure Cell 1 is executed first so user input variables are stored in memory for Cell 2).
 
 ---
