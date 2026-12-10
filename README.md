@@ -4,7 +4,7 @@ This repository contains the Jupyter Notebook solutions for **Python Assignment*
 
 ## 📋 Assignment Overview
 
-The notebook (`Python_Assignment_1.ipynb`) covers four main exercises:
+The notebook (`PYFundamentals.ipynb`) covers four main exercises:
 
 1. **String Concatenation:** Combining static greetings with dynamic user input.
 2. **String Slicing & Indexing:** Extracting specific characters, substrings, and reversing text using positive, negative, and dynamic indexing.
@@ -43,6 +43,6 @@ To run this notebook locally, you need:
 ## 📂 Repository Structure
 
 ```text
-├── Python_Assignment_1.ipynb   # Main Jupyter Notebook containing code and outputs
+├── PYFundamentals.ipynb   # Main Jupyter Notebook containing code and outputs
 └── README.md                   # Project documentation
 ```
